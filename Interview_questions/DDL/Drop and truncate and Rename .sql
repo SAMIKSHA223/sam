@@ -4,6 +4,7 @@
 -- Difficulty : Beginner
 -- =========================================
 
+
 -- Drop employees table
 
 -- =========================================
@@ -120,3 +121,4 @@
 
 -- Rename pipeline_execution_logs table
 -- to pipeline_logs
+-- Updated for Pull Request
